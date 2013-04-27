@@ -1,6 +1,7 @@
 # andstudy forge
 
 ## 2010
-* [이산수학](wiki/mathematical_structures_for_computer_science)
+
+* [이산수학(Mathematical structures for computer science)](wiki/mathematical_structures_for_computer_science)
 * [실용적 예제로 본 게임 인공지능 프로그램하기(Programming Game AI by Example)](wiki/programming_game_ai_by_example)
 

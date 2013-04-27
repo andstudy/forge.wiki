@@ -41,7 +41,7 @@
 * [7장](http://www.slideshare.net/suitzero/ss-3637191)
 
 ## 참고자료
-* [1장 규칙](mathematical_structures_for_computer_science-chapter1_rule)
+* [1장 규칙](mathematical-structures-for-computer-science-chapter1-rule)
 
 ## 발표 순서
 

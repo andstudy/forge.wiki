@@ -9,6 +9,7 @@
 * [The art of computer programming 1 : 기초 알고리즘](wiki/taocp-1)
 * [소프트웨어 아키텍트가 알아야 할 97가지(97 Things Every Software Architect Should Know)](wiki/97-things-every-software-architect-should-know)
 * [MongoDB 완벽 가이드(MongoDB: The Definitive Guide)](wiki/mongodb-the-definitive-guide)
+* [2011년 연말행사](wiki/year-end-event-2011)
 
 ## 2010
 

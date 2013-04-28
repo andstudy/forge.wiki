@@ -1,17 +1,17 @@
 # Adrenaline Junkies and Template Zombies 
 
 ## 발표자료
+* [ohyecloudy](http://www.slideshare.net/ohyecloudy/chap-17-18-26-33-81)
+* [whiletrue](http://www.slideshare.net/whiletrue0222/56152540)
+* [YouLim Choi](http://www.slideshare.net/tedypicker/ss-10437330)
+* [honggu](http://www.slideshare.net/jun0683/ss-10492389)
+* [kernel0](http://www.slideshare.net/kernel0/chap-332466782)
 
 ## 발표일정
 * 12/3 : 오종빈, 이영권, 최유림, 최홍준
 * 12/10 : 박종석, 정성우, 황승현, __
 
 ## 발표 항목
-* [ohyecloudy](http://www.slideshare.net/ohyecloudy/chap-17-18-26-33-81)
-* [whiletrue](http://www.slideshare.net/whiletrue0222/56152540)
-* [YouLim Choi](http://www.slideshare.net/tedypicker/ss-10437330)
-* [honggu](http://www.slideshare.net/jun0683/ss-10492389)
-* [kernel0](http://www.slideshare.net/kernel0/chap-332466782)
 
 ### ohyecloudy
 * 17 끝없는 장애물

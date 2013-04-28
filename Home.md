@@ -1,5 +1,9 @@
 # andstudy forge
 
+## 2011
+
+* [프로젝트가 서쪽으로 간 까닭은(Adrenaline Junkies and Template Zombies)](wiki/adrenaline-junkies-and-template-zombies)
+
 ## 2010
 
 * [이산수학(Mathematical structures for computer science)](wiki/mathematical-structures-for-computer-science)

@@ -7,6 +7,7 @@
 * [도메인 주도 설계 (Domain-Driven Design)](wiki/domain-driven-design)
 * [프로그래머가 몰랐던 멀티코어 CPU 이야기](wiki/multicore-cpu)
 * [The art of computer programming 1 : 기초 알고리즘](wiki/taocp-1)
+* [소프트웨어 아키텍트가 알아야 할 97가지(97 Things Every Software Architect Should Know)](wiki/97-things-every-software-architect-should-know)
 
 ## 2010
 

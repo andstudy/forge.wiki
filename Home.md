@@ -8,4 +8,6 @@
 * [xUnit 테스트 패턴(xUnit Test Patterns) & Debug It! 실용주의 디버깅(Debug It!)](wiki/xunit-test-patterns-debug-it)
 * [프로그래머의 길, 멘토에게 묻다.(Apprenticeship Patterns)](wiki/apprenticeship-patterns)
 * [프로그래밍 클로저(Programming Clojure)](wiki/programming-clojure)
+* [IT 개발자가 쓴 통쾌한 인간관리 이야기(Managing Humans)](wiki/managing-humans)
+* [2010년 연말행사](wiki/year-end-event-2010)
 

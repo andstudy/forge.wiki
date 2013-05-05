@@ -1,5 +1,9 @@
 # andstudy forge
 
+## 2012
+
+* [레거시 코드 활용 전략 (Working Effectively with Legacy Code)](wiki/working-effectively-with-legacy-code)
+
 ## 2011
 
 * [프로젝트가 서쪽으로 간 까닭은(Adrenaline Junkies and Template Zombies)](wiki/adrenaline-junkies-and-template-zombies)

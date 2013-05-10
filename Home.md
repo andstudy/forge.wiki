@@ -6,6 +6,7 @@
 * [Programming Challenges: 알고리즘 트레이닝 북](wiki/programming-challenges-2012)
 * [게임 프로그래머를 위한 기초 수학과 물리 (beginning-math-and-physics-for-game-programmers)](wiki/beginning-math-and-physics-for-game-programmers)
 * [Node.js 프로그래밍](wiki/node-js-programming)
+* [제프리 리처의 Windows via C/C++](wiki/windows-via-cpp)
 
 ## 2011
 

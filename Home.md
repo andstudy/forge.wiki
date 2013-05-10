@@ -33,4 +33,5 @@
 ## 2009
  
 * [레거시 코드 활용 전략 (Working Effectively with Legacy Code)](wiki/working-effectively-with-legacy-code-2009)
- 
+* [HARD CODE - 나잘난 박사의 IT 정글 서바이벌 가이드](wiki/hard-code)
+

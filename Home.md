@@ -29,4 +29,8 @@
 * [프로그래밍 클로저(Programming Clojure)](wiki/programming-clojure)
 * [IT 개발자가 쓴 통쾌한 인간관리 이야기(Managing Humans)](wiki/managing-humans)
 * [2010년 연말행사](wiki/year-end-event-2010)
-
+ 
+## 2009
+ 
+* [레거시 코드 활용 전략 (Working Effectively with Legacy Code)](wiki/working-effectively-with-legacy-code-2009)
+ 

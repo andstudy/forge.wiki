@@ -4,6 +4,7 @@
 
 * [레거시 코드 활용 전략 (Working Effectively with Legacy Code)](wiki/working-effectively-with-legacy-code)
 * [Programming Challenges: 알고리즘 트레이닝 북](wiki/programming-challenges-2012)
+* [게임 프로그래머를 위한 기초 수학과 물리 (beginning-math-and-physics-for-game-programmers)](wiki/beginning-math-and-physics-for-game-programmers)
 
 ## 2011
 

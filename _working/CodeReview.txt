@@ -1,3 +1,0 @@
-http://code.google.com/p/reviewboard/
-http://www.atlassian.com/software/crucible/
-http://smartbear.com/

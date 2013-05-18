@@ -1,5 +1,4 @@
-
-![ch1](images/the-psychology-of-computer-programming-ch1.jpg)
+![ch1](images/the-psychology-of-computer-programming-ch1.png)
 
 ## 1 장
 

@@ -78,5 +78,5 @@
 ## 회고
 * 기억 안 나는 게 약간씩 있네요. 덧붙여 주세요. [ParkPD]
 
-![ch2](images/the-psychology-of-computer-programming-ch2.jpg)
+![ch2](images/the-psychology-of-computer-programming-ch2.png)
 

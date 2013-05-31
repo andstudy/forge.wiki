@@ -37,4 +37,5 @@
 * [실전 윈도우 디버깅 (Advanced windows debugging)](wiki/advanced-windows-debugging)
 * [프로그램은 왜 실패하는가? (Why programs fail)](wiki/why-programs-fail)
 * [프로그래밍 심리학 (The psychology of computer programming)](wiki/the-psychology-of-computer-programming)
+* [컴퓨터 프로그램의 구조와 해석 : SICP (Structure and Interpretation of Computer Programs)](wiki/sicp)
 

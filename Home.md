@@ -39,3 +39,7 @@
 * [프로그래밍 심리학 (The psychology of computer programming)](wiki/the-psychology-of-computer-programming)
 * [컴퓨터 프로그램의 구조와 해석 : SICP (Structure and Interpretation of Computer Programs)](wiki/sicp)
 
+## 2008
+
+* [스크럼 Scrum : 팀의 생산성을 극대화시키는 애자일 방법론](wiki/scrum)
+

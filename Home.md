@@ -42,4 +42,5 @@
 ## 2008
 
 * [스크럼 Scrum : 팀의 생산성을 극대화시키는 애자일 방법론](wiki/scrum)
+* [OS 구조와 원리 : OS 개발 30일 프로젝트](wiki/os-structure)
 

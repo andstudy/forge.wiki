@@ -89,11 +89,10 @@
    '관리' 에 대해서 제대로 배워라
    개발자, 실무 출신의 관리자가 '관리' 에 대한 지식, 경험이 전무해서 실패하는 경우가 많다
    삼성의 5s 도입의 교훈
-  [http://news.naver.com/main/read.nhn?mode=LSD&mid=sec&sid1=101&oid=018&aid=0002025871&m_view=1&m_url=%2Fread.nhn%3Fgno%3Dnews018%2C0002025871%26uniqueId%3D20602 댓글]
+  [댓글](http://news.naver.com/main/read.nhn?mode=LSD&mid=sec&sid1=101&oid=018&aid=0002025871&m_view=1&m_url=%2Fread.nhn%3Fgno%3Dnews018%2C0002025871%26uniqueId%3D20602)
   하지만 우리나라 대기업은?
   정말 GE와 도요타만 들으면 진절머리가 날 정도다...
-  쟤네의 경영방식과 쓸데없는 툴 때문에 일 할 시간이 없다 -_- 
-  attachment:tsp-complain.jpg
+  쟤네의 경영방식과 쓸데없는 툴 때문에 일 할 시간이 없다
 
 Reference
  "CEO를 꿈꾸는 팀장의 조건"
@@ -101,4 +100,5 @@ Reference
  "프로 팀장의 조건"
  "팀장 정치력"
  http://hoyawon.egloos.com/2742892
- [http://channel.patzzi.joins.com/article/article.asp?aid=25799 헤드헌터, 기업 인사 담당자가 말하는 ‘팀장의 필수 조건’]
+ [헤드헌터, 기업 인사 담당자가 말하는 ‘팀장의 필수 조건’](http://channel.patzzi.joins.com/article/article.asp?aid=25799)
+

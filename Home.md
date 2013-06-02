@@ -45,4 +45,5 @@
 * [OS 구조와 원리 : OS 개발 30일 프로젝트](wiki/os-structure)
 * [도와주세요! 팀장이 됐어요- 소설로 배우는 프로젝트 관리](wiki/team-leader)
 * [프로그래밍 얼랭 (Programming Erlang)](wiki/programming-erlang)
+* [Java 언어로 배우는 디자인 패턴 입문 - 멀티 쓰레드 편](wiki/multithread-patterns-in-java)
 

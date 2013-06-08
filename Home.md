@@ -46,4 +46,5 @@
 * [도와주세요! 팀장이 됐어요- 소설로 배우는 프로젝트 관리](wiki/team-leader)
 * [프로그래밍 얼랭 (Programming Erlang)](wiki/programming-erlang)
 * [Java 언어로 배우는 디자인 패턴 입문 - 멀티 쓰레드 편](wiki/multithread-patterns-in-java)
+* [알고리즘 스터디](wiki/algorithm)
 

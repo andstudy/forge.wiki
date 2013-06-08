@@ -8,7 +8,7 @@
 ### 상태란? 상태변경이란?
 
 1. 그림을 보자
-![1](refactoring-to-patterns-replace-state-sltering-conditionals-with-state-1.png)
+![1](images/refactoring-to-patterns-replace-state-sltering-conditionals-with-state-1.png)
 
 1. 상태
   1. requested - 사용자의 권한요청 중
@@ -30,12 +30,12 @@
 
 1. 그림을 보자
 
-![2](refactoring-to-patterns-replace-state-sltering-conditionals-with-state-2.gif)
+![2](images/refactoring-to-patterns-replace-state-sltering-conditionals-with-state-2.gif)
 
 1. strategy 패턴과 비교
   1. 그림을 보자
 
-![3](refactoring-to-patterns-replace-state-sltering-conditionals-with-state-3.gif)
+![3](images/refactoring-to-patterns-replace-state-sltering-conditionals-with-state-3.gif)
 
   1. 모양은 비슷해도 동기가 다르다 - 상태전이, 상황에 맞는 로직 선택
   1. 절차도 다르다
@@ -45,7 +45,7 @@
 1. 그림을 보자
   1. 유닉스 조건이 추가됨 - if else 가 참기 힘들 정도로 많아졌다
 
-![4](refactoring-to-patterns-replace-state-sltering-conditionals-with-state-4.PNG)
+![4](images/refactoring-to-patterns-replace-state-sltering-conditionals-with-state-4.PNG)
 
   1. 복잡해진 코드
 
@@ -116,7 +116,6 @@
   1. 조건문 사라짐
 
         class PermissionRequested extends PermissionState...
-        
         	public void claimedBy(SystemAdmin admin, SystemPermission permission) {
         		if (!permission.getState().equals(REQUESTED) &&
         				!permission.getState().equals(UNIX_REQUESTED))
@@ -129,7 +128,7 @@
         		else if (permission.getState().equals(UNIX_REQUESTED))
         			permission.setState(UNIX_CLAIMED);
         	}
-
+        
         class PermissionRequested extends Permission...
         	public void claimedBy(SystemAdmin admin, SystemPermission permission) {
         		permission.willBeHandledBy(admin);

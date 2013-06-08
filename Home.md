@@ -48,4 +48,5 @@
 * [Java 언어로 배우는 디자인 패턴 입문 - 멀티 쓰레드 편](wiki/multithread-patterns-in-java)
 * [알고리즘 스터디](wiki/algorithm)
 * [패턴을 활용한 리팩터링 (Refactoring to Patterns)](wiki/refactoring-to-patterns)
+* [Pattern-Oriented Software Architecture Volume 1](wiki/posa1-2008)
 

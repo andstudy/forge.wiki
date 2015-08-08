@@ -4,7 +4,7 @@
 2015-08-01 ~ 
 
 ## 참석자 
-김경렬(allting), 
+ + 김경렬(allting)
 박주희(juhua77), 
 강대명(charsyam), 
 박민규(minq1205),

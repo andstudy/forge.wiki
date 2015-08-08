@@ -19,6 +19,7 @@
  + 오근현(ocworld)
  + 이남영(onlywis)
  + 이호련(tigerjj84)
+ + 최재영(lissome0)
 
 
 ## 발표 순서 
